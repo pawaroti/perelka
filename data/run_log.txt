@@ -1084,3 +1084,9 @@
 [2026-12-15 13:30:40] Łącznie 365 dni: 27 zajętych, 7 checkin, 6 checkout, 325 wolnych
 [2026-12-15 13:30:40] Status dziś (2026-12-15): free
 [2026-12-15 13:30:40] === Koniec ===
+[2026-12-16 08:11:49] === Start: 2026-12-16 ===
+[2026-12-16 08:11:49] Ładowanie: https://5806.center-inner.profitroom.com/avail-review/pl/room/474980/474980/9bd957797b4da9c0d9a417d4da8813cdcbb1ef9f
+[2026-12-16 08:11:53] Aktywny rok: 2026
+[2026-12-16 08:11:53] Łącznie 365 dni: 27 zajętych, 7 checkin, 6 checkout, 325 wolnych
+[2026-12-16 08:11:53] Status dziś (2026-12-16): free
+[2026-12-16 08:11:53] === Koniec ===
